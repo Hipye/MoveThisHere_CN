@@ -61,6 +61,11 @@
     </Reference>
   </ItemGroup>
 
+  <ItemGroup>
+    <!-- 反编译参考源码，仅供对照阅读，不参与编译（会与 MoveThisHere_CN.cs 类型重复） -->
+    <Compile Remove="reference\**\*.cs" />
+  </ItemGroup>
+
   <Target Name="DeployMod" AfterTargets="Build" Condition="'$(Configuration)' == 'Release'">
     <PropertyGroup>
       <ModDir>$(USERPROFILE)\Documents\Klei\OxygenNotIncluded\mods\Dev\MoveThisHere_CN</ModDir>
